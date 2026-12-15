@@ -131,6 +131,10 @@ src-tauri/src/
 
 界面颜色、文字、间距与组件尺寸见 [视觉规范](docs/visual-design-system.md)。
 
+## Star 历史
+
+[![Star History Chart](https://api.star-history.com/svg?repos=wustites/OrcaSVN&type=Date)](https://star-history.com/#wustites/OrcaSVN&Date)
+
 ## 许可证
 
 [MIT](LICENSE)

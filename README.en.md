@@ -117,6 +117,10 @@ src-tauri/src/
 - **Safe argument boundaries:** File targets are separated from command options with `--`.
 - **Clear feedback:** Errors retain the original SVN context to make diagnosis easier.
 
+## Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=wustites/OrcaSVN&type=Date)](https://star-history.com/#wustites/OrcaSVN&Date)
+
 ## License
 
 [MIT](LICENSE)

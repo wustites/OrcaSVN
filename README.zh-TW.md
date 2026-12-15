@@ -117,6 +117,10 @@ src-tauri/src/
 - **安全的參數邊界：** 使用 `--` 將檔案目標與命令選項分隔。
 - **清楚的回饋：** 錯誤訊息保留原始 SVN 上下文，便於診斷。
 
+## Star 歷史
+
+[![Star History Chart](https://api.star-history.com/svg?repos=wustites/OrcaSVN&type=Date)](https://star-history.com/#wustites/OrcaSVN&Date)
+
 ## 授權條款
 
 [MIT](LICENSE)

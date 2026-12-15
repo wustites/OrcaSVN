@@ -94,6 +94,10 @@ src-tauri/src/
 - **안전한 인수 경계:** `--`를 사용하여 파일 대상과 명령 옵션을 구분합니다.
 - **명확한 피드백:** 오류에 원래 SVN 컨텍스트를 유지하여 진단하기 쉽게 합니다.
 
+## Star 기록
+
+[![Star History Chart](https://api.star-history.com/svg?repos=wustites/OrcaSVN&type=Date)](https://star-history.com/#wustites/OrcaSVN&Date)
+
 ## 라이선스
 
 [MIT](LICENSE)

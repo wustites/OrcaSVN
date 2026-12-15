@@ -94,6 +94,10 @@ src-tauri/src/
 - **安全な引数境界：** `--` を使用して、ファイル対象とコマンドオプションを分離します。
 - **明確なフィードバック：** 診断しやすいよう、エラーには元の SVN コンテキストを保持します。
 
+## Star 履歴
+
+[![Star History Chart](https://api.star-history.com/svg?repos=wustites/OrcaSVN&type=Date)](https://star-history.com/#wustites/OrcaSVN&Date)
+
 ## ライセンス
 
 [MIT](LICENSE)
