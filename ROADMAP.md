@@ -18,3 +18,7 @@
 - 提供大型仓库的增量状态刷新
 - 完善无障碍和高对比度主题
 - 建立兼容性矩阵，覆盖多个 SVN CLI 版本和操作系统
+
+## 备选技术方向
+
+- 将 [Rune](https://github.com/anomalyco/rune) 列为 Rust 原生桌面 UI 备选方案，现阶段继续使用 Tauri + Vue 3。后续可用大型工作区的文件列表和 Diff 预览做独立原型，对比两种方案在 Windows、macOS 和 Linux 上的首屏耗时、滚动流畅度和内存占用，并评估现有 Rust SVN 逻辑的复用成本。
